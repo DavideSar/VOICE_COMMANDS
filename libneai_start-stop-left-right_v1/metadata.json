@@ -1,0 +1,147 @@
+{
+    "accelerators": [],
+    "algorithm_type": "classifier",
+    "class_names": [
+        "STOP",
+        "START"
+    ],
+    "commit": "HEAD",
+    "compilation_date": "2026-04-29T14:27:10.056619",
+    "compilation_flags": {
+        "float_abi": "hard",
+        "fshort_enums": true,
+        "short_wchar": false
+    },
+    "compilation_str": "{'compilation_dict':{'request_type':'library','api':{'env':'PROD','version':'v3'},'version':{'web_api':{'env':'PROD','version':'v3'},'local_api':{'version':'2026.03.05.0','platform':'win64'},'studio':'5.1.1'},'compilation_flags':{'float_abi':'hard','short_wchar':false,'fshort_enums':true,'use_knowledge':false},'mcu':'cortex-m4_renesas_uno-r4-wifi','sensor':'','accelerators':[],'request_origin':'manual','algorithm_type':'classifier','lib_version':'v3_3938dd5','info':{'progression':{'evals_done':20000,'optimization_progress':1.0,'elapsed_time':183,'cpu_info':{'cpu_nb_cores':22,'cpu_nb_cores_for_optimization':15},'state':'finished'},'max_ram':16000,'max_flash':32000,'optimization_global_id':'e425c221cbe63e21c8ea873fcef01c75','version':{'local_api':'2026.03.05.0','studio':'5.1.1'},'creation_date':'2026-04-29T10:37:24+00:00'},'class_names':'STOP,START','results':[{'result_id':19,'combination':{'type':'classification','name':'RF','params':{'n_estimators':135,'max_depth':2,'max_leaf_nodes':25,'min_samples_leaf':7,'max_features':0.5,'bootstrap':false,'beta':5.0,'tmp_dir_path':null},'preprocessing_chain':[]},'model':null,'performance':{'performance':{'score':0.672,'main_kpi':0.7091},'memory_usage':{'estimated_ram':20,'estimated_flash':19868,'estimated_flash_knowledge':null}},'learning_min_lines':null,'knowledge':'eNqtWVvPqzqW_Cut_TyMABsbWuqHkAskIUASwiVHLYv7JUAId3LU_33YWz0zmuOe1mjUT9_nSimUV2qVl5PffzRt3LTvMO66vE5__PlPv_313_70o3pHcbkufv_R5Wntl6SM63UJWQmtr0Z5Fddd_v4Jceu6HioSd31e-f277X6CQPg7XK9v9BMR2Z9IEvv90MYdyaPu17tHfu-v__xQYXfcqGYiOq8tETnPYLvd9bYzhAgJs3Zv-uOi84fXee-j6bCz0nbetJozPeYD7A7O3MuXx1C6gfx9eVOdiPlx-4EG6ziDNIlRbVTKI6v0nhFVUHuMOYZPr4kZ2DAEZaZiA-45vqpHcAjbXiQsZoKwL4AG9dx46uPjeCpa00WcOZvKVVLNZXFSQiJ_6VBe70aB_eJUmvujZrYbowL9AvWDmGXStb47AYozogO1wyrgK6G_EjuYtyrGSm6GA4QmcF6fY3K5cq6B3JOXAFm4j9aL_5huxOjjk-HUIUES4M0Sk3AoO5tIFgS6DK8mPjIzAwdT2eHH-BjSEc7sVbDJ47hMSWLN-oERDpF6xskswgM7ZoRzgThsPVIlubvhMGnvo3HcivGmiLjyO6qhaYR-TY4hL0gv5qO3nl6NGzHimMvH5NTaiXQTqHliX6zZvkg7VwiAPKD4wT_HSeuqWRlwIvSSd7sLYqSjc68H_igdBCA-d4Ux9ss3UOBYyPGzwM_EanoOypqU3LS7lEWd6xriLM3sU5Wy4hYUqpfs48hIikGp7zjnwlHI8PLdDj0UZfIZOjDW7Ut9qbx5a5LCHHVplL3Bc4NSlE039PUdJ2uv8hWJ9w-jqrYpfkHnhtKyJdOEzCKpNIxzP9KQizdSYPRDuHntpNPTNVwctMfC6btEtBSTPBlxGgF3Z7mz_NpsNn_5y4-fndAvTfzTwHndI_gT6TL_F_Lb6vifnRS-q7XDui6OyNoPzUL8tvWXldC3Q_y3ldBn68vZu_xnHYFsxwHa7rj5vvzLF94NTn2StpCVu1-_P8XBnidy2jiehbx5U2h8YzvT60qqR9Y0tlTASn0OY8L1g_3lXtyogAvDixJmbkNQ8BEyvyCQSVFhRhDzkFEQeD0I32B4SM3wZncM5rUi2XPJbIWzseNPRNLc75T33Ts7u6xECHcc82uQTebwsEbQFPpwYUzRHwwlOQbb9DaCLCmyfnvL30yVNkHPzebZJ4CphedNQLuvKXlHh3B1wqVc-mmmgxNIu1pxImJk7YF4XmleUuE7GfOFOJ5xkDi7MqWOEbeA4yd0j7SlMoyAfNmOVQx1fXbsdfyZQfZ87UO1ul_0l9JUgRgRc2xxqUjB2jfk_MZBWVqvmtOqKotFD45a9ClJK3QEoisu8Va6ccOuTKpAyMwuQeXkgjwoJt5opVszaFeG3bXRPezUaVuJmZl9ES8u1uXYfrI9A6I22o8OuWTsa2MuWhYPatT482HBd88m4iKSdUtXRrqXm4l2VVK-_R7w_y9fhVleRm1cr9Gd9P-7tSDv-Y_JCOWvat5g1z9uWlnoqs-t-dpeK65MrZCFlyKQ35Y_n15LABJbavw973sT24elmN2O-Lj3j-Vt-bqqal6kUHO3EhG-gySIa4ww4EuYLz_WAzdz5ij51xRNT0KYILsKS8PjcadfN6RgOPyIvSHakdJ5V50GJpXVI5zdBJ7wG3cjQ0Wex3jHuo_dFS74ol6lycCKe71xY3gd9i0c-UsCk1piU3Hl9twVvf0TuBbLm70CpYahogziESKUO2d3sxOftXITzamOdHX7Ca04GrIy12ed2RWFxphrhh1HOQuD6DI0Tq5zH7HqDz1Uxdv659hKh0ivJ17c9vPAcHXwibwmVMc5CQN3IRudlUNNmiMhR2_-BDYjZONLC5NCQSK_PYV2dAY3Zz5Dg2wjOI01ow5tn9tszbzj_AOfzEYPPez3qp3emcsgJW_wPozFal1OZe8DIq8R1YCQr2EAbMFgF7Feig748E1JuAEeGGNOq0-u1y_mcGwLR9Skwon3kRqpKB3B3r0e-JRXH5m6LKhdt-qdi7moZXbvyCZEEETPQ35gHaZmUmXaiLI812N-fg6DnusnWSyGQp2gqMxz0VXvfbeBkMc39XaCslVoTYUO2kE7PcVqqK2lYx9gB6A8XDKIOe1TvsfoPJ7amxbGZmZeLjqaFZvlK8UNBXvrnoGHoWlu3DAAErd1NRDgRY7PONsJR3TEu1Lc14UVx4KPQv7kbmrxOa6fJ5k_KBy3KHTjYEg_8zBJiWyt9R2Z49BFuQS_Yiip9hSIsrvuJ94nkYxVfDORhjQsk2nXckESQf8-vKNceKmhXVu9uJ53u_gYutH6gQqTmcjVXCa66Lr3eEqBWlscV3fX7qUud-SZx-yddqW6rNrM9NidkzkmTqWVWvfuCrCX2A2zVdOjcYnYOFPSi6EPc8a-xYMHeShG7s-6i8zVvZ_WXaaHlbdE93IFP4xl3ZrQNGUnDDCXb4K0gmu0BFbPnTu73yUNeF-6rM4r-E12vvcMJiBLHH_R4_Wt7UEXshoYtmUvMp8lW3XyTEWC0i1itS4fttpkreuFSYcpd5Q6cj_3zhqAtvTszd3Y4gkUZvzwnEH-TDxuUB5P6soLRzZgD-7cA4xqfFb9ZHFFG7gRlAn2CF-Jb6h-MUI3UWLwPFjRTQ_3INM71FoR-1zQodLcVz23bODs8JTzuoTn7cKPpE_fynWz-RcduP8VjG2eZv88GW0-taNsVtZSve7v-WwfTq67uZbny_5zvffyNnDz-bjf9beHer0P2TmFYeuOrua8j318TA11O_J964yPWHWkm9M6ee9cHJm7xqY2SyKjdaM84ZohBrbmaPBaBdTceZLVr1S_mHukuBctK5ON7-0By9htqz0brxr99u0z-nsy3Uw149fyPUN5zNXLTkPJLQr3eoqHbngxWcdvh_nbOE0TaaNgMft6IsGTVR0VwzP6Rgegt-0I60_QFsnaFCmIWZtBqeO7GRG3uxQxNSsCVYVPcOQfQWs9i9AmchiqQJD2-sQZ21io7kUSYA3eTElic_E6rp5exHt_sWFBdjUMyAG1jd230cuFhStLogn0SB8zbpCHEtzwV4EJyRPokZ20AXcVntQUtxl7EsGwMwU33mJIMnJ3rTs-M-exiqFC1j4-g0J1gxaLB2GShN1wcac1YngbN_VzvFlkqa3DfsyjDL5OndWf70L0iip3PlsbgVGFA7I1vX23UNd1e0LJTun2GPU7O51r2b2azaXjh1eSdizg91_41FMQso04yJp3xnavlVXJtaLDXbgJJ1vXO4L-cBgqoeJYfU1ak5uSeFdP7qjst648hYeINd_ioF6hgrxoa16CxoIX3wtOAG3RPchPotFMbl_fd4mGDf9c8zHKkrwMVXUqBpvNgk06HLoG3D9fB17GdBi2mGeuQWM-g5tCvu4Vz7HIgySBZO1sqPHkriZXfMSpJcrFlEQmK_DqExoYIAd7qu-KUZJx8Q7r6wjMMt8hN0kQmclMxBNJ61AsB3TiLdZa12wrCUJ12ngDMvbRefXmqxSV6FLCZdyUxib6RCdbbzs2UW1PTzLGKLnI2Q1wEbbD2JdlXknvIf_OxQO4trrw6NkWIb_VoBl9TjY_8MHDWW8K7FrNyDsmqWqD99Dpw2Sz49CjKQA718It8yyiY3LCTTbsvjDapWpovBT-wL_Fu7l6DxI9mq7j1lhcy4KRlQbNkw3FeajH9NCUXZd86qYcLpr3UCfQ2GukKh-owAi4jXfQ5_5VoS_vgB2Ga-EGMpYOSvj4ZxtsyOpeYqnhQ03JYL1KMA9fIyfrE-VkspltCWXgrqWVFVGNgqDBorJ6E-6GvTt5wGRrYBvfeMFME9fMvISOMDEybPf4_mpcfpiY_YE4keGuE7AqQJm3m3O_Gpg5t7yPqjFF3SGYiiJ5Hxo2_xdfRUa_HOJ_ejF_umxmPW450dAljRIuM5_X9W5UPY5R6fnbcZSm-lazpSdr8fF8zNI52qQIveqPl-u27h33Yutt04l93G91Vb7S_XN_P10fy76KHE7p-m3dvlUdRBNaT5mOkZzpreKCjzEea3LBI_MdieCR6dEB9TMcc2RMUqby3OerdslGOT86STk9hPEj-mgqQFclxO5IuJV2N2mjSmerIUTJ683rs2-0IvwKE2dev4tTAJSR8iVU4rBboqfCmu5HXDRJjUHvv2KssmQ93uQ3loMBspMor258ATCe5adQosQtbZa0O8Q83hE_zHy9T-t3EmzsuYfrlQkNj_esHFf_hfNrOEvHJMqehal7p7l2i5o1pvdnH1Y2EtloWSn6rW61Wo_yKbZ6ZnANu3Yuln968_IXsmRnZksJJz0O9rZ3dx8JA2z7EV7Jhq2vd16brchBwTc37rEdJWmsyfaYPD-bSxNwg6q0rbsZ37EvVLuiTbbMzMM4W2xV-gSmeZXEUr9G3-vyZQ678Rtmu1ushrx4Kl-Krgl3xRbIh1nzKQrM4j7u3HydDNTxSp6Rf_oug55pERpGReWmgbMqLXvdSCpsfSTWyVbyCtEw-488PbYbeHtWXfWA7nfI-JyJCHsnYtGZ_vyUYO0PhwKSHD12DaOKiONgJOY6uUWBtc6En3odAq-ipPWqWB4OhsTEKPkmWcsC4ci8kSd87xyuIwHI7PMkfvLyot0skdPw9kwkZb8XpMds4mWPT7Nt-cxJH8-hY5vb_VO9lVZVcIrzlG6ri1Ts-mOu664hJCrRGWYJ4uhl8ukNiEAJpXJNyMZ9xp17hIQjBwIM7ibeVGcXnNhiKkYr-ZT8E7hi-eHNsObM56iafcJqkqDK7ecl7o2DDh6RuVwCMkve-HQu9_StHi6myigmOg79Zo63g1Rj7BtaqOuXHnjrQWt8os69ZOv4bpY1n0eajNc8cfkkqiXJyma8KAJYzsuNKWEdO2h2ppAl67BBjqOSrhcz3lJIyhGhNvxndSmqwBVvlj8sJ2x9CpTzAbrbLtt6nGQ2uvR2YbOkR-4cn5JEfgvJ6RmoezTioF_v0EDj0qmoLbVqeGtKX4D1mDkWRNgvYhR0eNo9yBsY2Vdq5FtS_MPk-kfXXQ5x7P9trCv9rsuTPP71DeRvv__oer_tSR6tK3Yl_A8A_xHgeAqR_ojwkEIoDkB_RCBHIeIfEUH4I4IoPYjSjCk9IvUskdIjURyJ0sOxgII4lob-QRnpOtJF4ugqcXSZOEizBJol0CxEq0f0HjFVdE6k1Yv0HiXaByxHQ5QungM0ROnieZoFWBrCtD1pXZA2sUCzEK0e0eoxrQvT6kWaJdHqJUo9YHkaolkcpR7wHA1R6gGgWYBSDyCgIZpFtyug-xUgOhzojgWYZok0i25aINFJQ7sQsiKdR5R6yLM0RNUeAp6GaBakWbQLIe1CSLsQ0l0LaRdCkVYv0nukXQhpFwq0CwXahQLtQoE-LgT6vBBoFwp0Fgq0CwWBpSFqjwKiWYhmYZqF6T3SWSjQWSjQWYhoFyLahYjOQkRnIeLpg5HOQgRoFu1CRLsQ0S5EAs1CNAvTe6SzENEuRLQLEe1CTLsQs5QuzFHOwXQWYjoLMQD0KEGPSJDWRdcL0_XCdL0wXS-MaV30-IJFqqpYotWvE8zPGTGvm6EnXf6N__u36iD-dZEV_p39-y_Sv-bEX7dc_j-nRlL71S_ktx93yzB_zp93a3Ozfvz1b3_7D3i1DQ8=','knowledge_dat':null,'commit_tag_used':'v3_3938dd5'}],'data':{'nb_cols':4096,'nb_lines':[[{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':5},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15},{'file_type':'class','nb_lines':15}]]},'toolchain_type':'gcc','only_emulators':false},'sign':282355,'license_key':'***'}",
+    "compile_emulators": true,
+    "compile_library": true,
+    "data": {
+        "nb_cols": 4096,
+        "nb_lines": [
+            [
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 5
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                },
+                {
+                    "file_type": "class",
+                    "nb_lines": 15
+                }
+            ]
+        ]
+    },
+    "learning_min_lines": null,
+    "lib_limited": false,
+    "library_id": "69f2153ed2a9591c3082a452",
+    "library_md5sum": "d373e6b12955bb22d831e51045621ebb",
+    "mcu": "cortex-m4_renesas_uno-r4-wifi",
+    "mcu_cpn": "UNO R4 WiFi",
+    "mcu_display_name": "Arduino - UNO R4 WiFi",
+    "mcu_family": "RA4M1",
+    "mcu_group": "arduino",
+    "mcu_type": "cortex-m4",
+    "mcu_vendor": "Renesas",
+    "optimization_info": {
+        "creation_date": "2026-04-29T10:37:24+00:00",
+        "max_flash": 32000,
+        "max_ram": 16000,
+        "optimization_global_id": "e425c221cbe63e21c8ea873fcef01c75",
+        "progression": {
+            "cpu_info": {
+                "cpu_nb_cores": 22,
+                "cpu_nb_cores_for_optimization": 15
+            },
+            "elapsed_time": 183,
+            "evals_done": 20000,
+            "optimization_progress": 1.0,
+            "state": "finished"
+        },
+        "version": {
+            "local_api": "2026.03.05.0",
+            "studio": "5.1.1"
+        }
+    },
+    "performance": {
+        "memory_usage": {
+            "estimated_flash": 19868,
+            "estimated_flash_knowledge": null,
+            "estimated_ram": 20
+        },
+        "performance": {
+            "main_kpi": 0.7091,
+            "score": 0.672
+        }
+    },
+    "request_type": "library",
+    "sensor": "",
+    "studio_info": {
+        "local_api": {
+            "platform": "win64",
+            "version": "2026.03.05.0"
+        },
+        "studio": "5.1.1",
+        "web_api": {
+            "env": "PROD",
+            "version": "v3"
+        }
+    },
+    "toolchain_version": "arm-none-eabi-gcc (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009",
+    "user_info": {
+        "company": "Its Aerospazio/Meccatronica",
+        "email": "davide.sargiacomo@edu.its-aerospaziopiemonte.it",
+        "first_name": "Davide",
+        "last_name": "Sargiacomo"
+    }
+}
